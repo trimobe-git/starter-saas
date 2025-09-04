@@ -47,3 +47,30 @@ npm run lint     # Run ESLint
 - `components.json` - shadcn/ui configuration
 - `src/app/layout.tsx` - Root layout with font loading
 - `next.config.ts` - Next.js configuration with image settings
+
+## shadcn/ui Priority Guidelines
+
+**ALWAYS prioritize shadcn/ui components when building interfaces:**
+
+1. **Before creating any UI component:**
+   - Check existing components in `src/components/ui/`
+   - Consult https://ui.shadcn.com for available components and patterns
+   - Install missing components automatically: `npx shadcn@latest add <component>`
+
+2. **Component Installation Workflow:**
+   ```bash
+   # Check what's already installed
+   ls src/components/ui/
+   
+   # Install new components as needed
+   npx shadcn@latest add dialog form input textarea select
+   ```
+
+3. **Design System Standards:**
+   - **Style**: New York variant (from components.json)
+   - **Theme**: Stone base color with CSS variables
+   - **Icons**: Lucide React only
+   - **Patterns**: Follow shadcn/ui documentation examples and blocks
+
+4. **Never create custom UI components** without first checking if shadcn/ui has an equivalent
+5. **Always use shadcn/ui blocks and patterns** from the official documentation when available

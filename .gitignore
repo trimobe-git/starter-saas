@@ -12,30 +12,78 @@
 
 # testing
 /coverage
+*.lcov
 
 # next.js
 /.next/
 /out/
+.next/
 
 # production
 /build
+/dist/
 
-# misc
-.DS_Store
-*.pem
+# runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
 
-# debug
+# logs
+logs
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
+lerna-debug.log*
+
+# diagnostic reports (https://nodejs.org/api/report.html)
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# misc
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.pem
+*.p12
+*.key
+*.mobileprovision
 
 # env files (can opt-in for committing if needed)
-.env*
+.env
+.env.*
+!.env.example
 
 # vercel
 .vercel
+.vercel.json
 
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store*
+Icon?
+
+# Claude Code and MCP
+.claude/
+.mcp.json
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+.parcel-cache/
